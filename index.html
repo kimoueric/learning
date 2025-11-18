@@ -1,38 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cours-1</title>
+    <title>Capture Photo</title>
+    <link rel="stylesheet" href="./index.css">
+
 </head>
 <body>
-    <!-- Grande boite -->
-    <div>
-        <h1>Espace de connexion</h1>
-
-        <!-- Petite boite pour formulaire de connexion -->
-        <div>
-            <form action="">
-                
-                <input type="text" id="username" name="username" required placeholder="email ou username">
-                <br><br>
-                
-                <input type="password" id="password" name="password" required placeholder="password">
-                <br><br>
-                <input type="submit" value="Se connecter">
-            </form>
+    <div class="container">
+        <header>
+            <h1>Capture Photo</h1>
+            <p class="subtitle">Prenez des photos avec votre caméra</p>
+        </header>
+        
+        <div class="camera-section">
+            <div class="video-container">
+                <video autoplay playsinline></video>
+            </div>
+            
+            <div class="controls">
+                <button id="takePhoto">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" fill="currentColor"/>
+                        <path d="M9 2L7.17 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4H16.83L15 2H9ZM12 17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7C14.76 7 17 9.24 17 12C17 14.76 14.76 17 12 17Z" fill="currentColor"/>
+                    </svg>
+                    Prendre une photo
+                </button>
+            </div>
+        </div>
+        
+        <div class="photo-section">
+            <h2 class="section-title">Photos capturées</h2>
+            <div id="photoSpace">
+                <div class="empty-state">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 4H7L9 2H15L17 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" fill="rgba(255,255,255,0.5)"/>
+                        <path d="M12 17C14.2091 17 16 15.2091 16 13C16 10.7909 14.2091 9 12 9C9.79086 9 8 10.7909 8 13C8 15.2091 9.79086 17 12 17Z" fill="rgba(255,255,255,0.5)"/>
+                    </svg>
+                    <p>Aucune photo capturée</p>
+                </div>
+            </div>
         </div>
     </div>
-
-    <!-- video space -->
-    <video autoplay></video>
-
-    button to take  photo
-    <button id="takePhoto">Prendre une photo</button>
-
-    <!-- photo space -->
-    <div id="photoSpace"></div>
     
+  
 </body>
 <script src="./index.js"></script>
 </html>
